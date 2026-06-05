@@ -34,16 +34,16 @@ const addComplaint=async()=>{
     description:description,
     image:image
   }
-  await axios.post("https://devika-nmmp.onrender.com/complaints", newComplaint);
+  await axios.post("https://complaint2.onrender.com/complaints", newComplaint);
 getComplaints();
 };
 const getComplaints=async()=>{
-  const response=await axios.get("https://devika-nmmp.onrender.com/complaints")
+  const response=await axios.get("https://complaint2.onrender.com/complaints")
   setComplaints(response.data)
 }
 const deleteComplaint=async(id)=>{
   try {
-    await axios.delete(`https://devika-nmmp.onrender.com/complaints/${id}`);
+    await axios.delete(`https://complaint2.onrender.com/complaints/${id}`);
     getComplaints();
   } catch (error) {
     console.error("Error deleting complaint:", error);
